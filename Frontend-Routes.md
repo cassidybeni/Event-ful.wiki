@@ -1,10 +1,32 @@
 # Backend Routes Table 
 
+**Event Planner:**
+
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
+| /signup | POST /users|
+| /login | GET /users| 
+| /my-profile | GET /users/user_id | 
+| /services/category | GET /services/category | 
+| /services/(category?)/:id | GET /services/(category?)/:service_id |
+| /favorites |GET /favorites | 
+| /favorites | POST /favorites/:service_id | 
+| /favorites |DELETE /favorites/:service_id |
+| | | 
+
+**_IF WE ARE DOING SERVICE PROVIDER:_**
+
+**Service Provider:**
+
+| Front-end Route | Backend API | 
+| ----------- | ----------- | 
+| /signup | POST /users|
+| /login | GET /users| 
+| /my-profile | GET /users/user_id | 
+| /add-service	 | POST /services |
+| /my-profile/edit | DELETE /services/(category?)/:service_id |
+| /my-profile/edit| UPDATE /services/(category?)/:service_id |
 | | |
-| | | 
-| | | 
-| | | 
-| | | 
-| | | 
+| | |
+| | |
+| | |
