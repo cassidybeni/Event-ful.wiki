@@ -1,6 +1,6 @@
 # User Stories
 
-### IF WE ARE NOT DOING SERVICE PROVIDERS:
+### If we are doing service providers:
 
 **Event Planner:**
 
@@ -21,7 +21,7 @@
 > * check or uncheck from their checklist once a service is booked
 
 
-### **_IF WE ARE DOING SERVICE PROVIDERS:_**
+### IF WE ARE DOING SERVICE PROVIDERS:
 
 **Event Planner:**
 1. A user should be able to create an account.
