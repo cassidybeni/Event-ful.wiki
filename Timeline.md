@@ -1,6 +1,6 @@
 # Timeline
 
-**still in progress (time-frames should go in parentheses) :** 
+**Still in progress (time-frames should go in parentheses) :** 
 > (In order to fill in the other numbers, we have to figure out what our key features are aside from user authentication)
 
 ###  If we are not doing service providers:
