@@ -17,7 +17,7 @@
 | | | 
 | | | 
 
-**_IF WE ARE DOING SERVICE PROVIDER:_**
+**_IF WE ARE DOING SERVICE PROVIDERS:_**
 
 **Service Provider:**
 
