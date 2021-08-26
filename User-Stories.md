@@ -7,9 +7,9 @@
 1. A user should be able to create an account.
 2. A user should be able to login.
 3. A user should be able to create/edit a checklist of what services they are looking for
-> * DJ / MUSIC PERFORMER
-> * Catering 
-> * Venue
+* DJ / MUSIC PERFORMER
+* Catering 
+* Venue
 > We can expand on this if necessary ... 
 4. A user should be able to click on a service in their checklist and view multiple providers for the service.
 5. A user should be able to click on a service provider and see a detailed view
