@@ -13,6 +13,9 @@
 | /favorites | POST /favorites/:service_id | 
 | /favorites |DELETE /favorites/:service_id |
 | | | 
+| | | 
+| | | 
+| | | 
 
 **_IF WE ARE DOING SERVICE PROVIDER:_**
 
