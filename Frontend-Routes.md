@@ -20,7 +20,7 @@
 | | | 
 
 ### If we are doing service providers:
-(KEEP BOTH TABLES)
+(KEEP BOTH TABLES IF DOING SERVICE PROVIDERS)
 
 **Service Provider:**
 
