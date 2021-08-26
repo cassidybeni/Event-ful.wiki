@@ -1,5 +1,7 @@
 # Backend Routes Table 
 
+### If we are not doing service providers:
+
 **Event Planner:**
 
 | Front-end Route | Backend API | 
@@ -17,7 +19,7 @@
 | | | 
 | | | 
 
-**_IF WE ARE DOING SERVICE PROVIDERS:_**
+### If we are doing service providers:
 
 **Service Provider:**
 
