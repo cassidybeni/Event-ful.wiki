@@ -1,6 +1,6 @@
 # User Stories
 
-### **_IF WE ARE NOT DOING SERVICE PROVIDERS:_**
+### IF WE ARE NOT DOING SERVICE PROVIDERS:
 
 **Event Planner:**
 
