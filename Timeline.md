@@ -28,8 +28,8 @@ etc...
 * Routes and backend logic ()
 
 **Event Planner:**
-1.
 
+1.
 2. 
 3.
 4.
@@ -38,6 +38,7 @@ etc...
 etc... 
 
 **Service Provider:**
+
 1.
 2. 
 3.
