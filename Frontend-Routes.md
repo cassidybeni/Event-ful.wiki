@@ -40,7 +40,7 @@
 | /provider-profile | GET /users/providers/:user_id |
 | /profile/create | POST /users/providers/:user_id |
 | /profile/edit | DELETE /users/providers/:user_id |
-| /profile/edit| UPDATE //users/providers/:user_id |
+| /profile/edit| UPDATE /users/providers/:user_id |
 | /services/category | GET /provider/category | 
 | /services/(category?)/:service_id | GET /provider_id|
 | | |
