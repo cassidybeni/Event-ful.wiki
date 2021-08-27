@@ -12,7 +12,7 @@
 | POST | Checklist | CREATE | /checklist/:user_id |
 | GET | Checklist | SHOW | /checklist/:user_id |
 | PUT | Checklist | UPDATE | /checklist/:user_id |
-| DELETE | Checklist | DESTROY | /checklist/:userid |
+| DELETE | Checklist | DESTROY | /checklist/:user_id |
 | | | |
 | | | |
 
