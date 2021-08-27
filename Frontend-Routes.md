@@ -45,11 +45,11 @@
 | /checklist | UPDATE | /checklist/:user_id |
 | /checklist| DELETE | /checklist/:user_id |
 | /checklist | GET | /checklist/:user_id |
+| /:category | GET /provider/category | 
+| /:category/:providerUser_id  | GET /provider/:providerUser_id |
 | /provider-profile | GET /users/provider/:providerUser_id |
 | /profile/edit | DELETE /users/provider/:providerUser_id  |
 | /profile/edit| UPDATE /users/provider/:providerUser_id  |
-| /services/category | GET /provider/category | 
-| /services/(category?)/:providerUser_id  | GET /provider/:providerUser_id |
 | | |
 | | |
 | | |
