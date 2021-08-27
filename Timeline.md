@@ -52,10 +52,11 @@ etc...
 
 **Service Provider:**
 
-1.
-2. 
-3.
-4.
-5. 
+1. **Profile full CRUD:**
+* Profile edit page ()
+* Profile show page ()
+* Backend routes and logic ()
+2. **Appointment tracking**
+> Still needs to be figured out 
 
 etc ...
