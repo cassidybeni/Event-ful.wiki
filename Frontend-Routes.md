@@ -1,38 +1,40 @@
 # Frontend Routes Table 
+> Still unsure / may be altered
+> favorites is still under consideration
 
 ### If we are not doing service providers:
 
-**Event Planner:**
-> favorites is still under consideration
-
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
 | /signup | POST /users|
 | /login | GET /users| 
-| /my-profile | GET /users/:id | 
-| /services/category | GET /services/category | 
-| /services/(category?)/:id | GET /services/(category?)/:service_id |
-| /favorites |GET /favorites | 
-| /favorites | POST /favorites/:service_id | 
-| /favorites |DELETE /favorites/:service_id |
+| /my-profile | GET /users/:user_id | 
+| /services/category | [input api endpoint] | 
+| /services/(category?)/:service_id | [input api endpoint]|
+| /settings | DELETE /planner-profile/:user_id |
+| /setting | UPDATE / planner-profile/:user_id |
 | | | 
 | | | 
 | | | 
 | | | 
+
+> If we're doing favorites:
+| Front-end Route | Backend API | 
+| ----------- | ----------- | 
+| /favorites |GET /favorites/:user_id | 
+| /favorites | POST /favorites/:user_id| 
+| /favorites |DELETE /favorites/:user_id |
+
 
 ### If we are doing service providers:
-(KEEP BOTH TABLES IF DOING SERVICE PROVIDERS)
+(KEEP ALL TABLES IF DOING SERVICE PROVIDERS)
 
-**Service Provider:**
 
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
-| /signup | POST /users|
-| /login | GET /users| 
-| /my-profile | GET /users/user_id | 
-| /add-service	 | POST /services |
-| /my-profile/edit | DELETE /services/(category?)/:service_id |
-| /my-profile/edit| UPDATE /services/(category?)/:service_id |
+| /profile/create | POST /provider-profile/:user_id |
+| /profile/edit | DELETE /provider-profile/:user_id |
+| /profile/edit| UPDATE /provider-profile/:user_id |
 | | |
 | | |
 | | |
