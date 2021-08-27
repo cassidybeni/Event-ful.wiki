@@ -19,6 +19,7 @@
 | | | 
 
 > If we're doing favorites:
+
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
 | /favorites |GET /favorites/:user_id | 
@@ -27,6 +28,7 @@
 
 
 ### If we are doing service providers:
+
 (KEEP ALL TABLES IF DOING SERVICE PROVIDERS)
 
 
