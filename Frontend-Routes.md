@@ -18,7 +18,7 @@
 | /dashboard| DELETE /checklist/:user_id |
 | /dashboard | GET  /checklist/:user_id |
 | /:category | [input api endpoint] | 
-| /:category/:providerUser_id | [input api endpoint]|
+| /:category/:provider_id | [input api endpoint]|
 | | | 
 | | | 
 
