@@ -25,5 +25,9 @@
 | GET | Checklist | SHOW | /checklist/:userid |
 | PUT | Checklist | UPDATE | /checklist/:userid |
 | DELETE | Checklist | DESTROY | /checklist/:userid |
+| POST | ServiceProfile | CREATE | /profile/:userid |
+| GET | ServiceProfile | SHOW | /profile/:userid |
+| PUT | ServiceProfile| UPDATE | /profile/:userid |
+| DELETE | ServiceProfile | DESTROY | /profile/:userid |
 | | | |
 | | | |
