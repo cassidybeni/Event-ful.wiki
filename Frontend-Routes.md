@@ -37,7 +37,7 @@
 | /login | GET /users| 
 | /planner-profile | GET /users/planners/:user_id | 
 | /settings | DELETE /users/planners/:user_id |
-| /setting | UPDATE /users/planners/:user_id |
+| /settings | UPDATE /users/planners/:user_id |
 | /provider-profile | GET /users/providers/:user_id |
 | /profile/edit | DELETE /users/providers/:user_id |
 | /profile/edit| UPDATE /users/providers/:user_id |
