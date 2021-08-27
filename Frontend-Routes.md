@@ -1,5 +1,6 @@
 # Frontend Routes Table 
 > Still unsure / may be altered
+
 > favorites is still under consideration
 
 ### If we are not doing service providers:
