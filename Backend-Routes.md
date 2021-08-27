@@ -21,16 +21,16 @@
 
 | HTTP Method | Controller | Action | URL
 | ----------- | ----------- | ----------- | ----------- |
-| POST | Users | CREATE | /users/planners |
-| GET | Users | SHOW | /users/planners/:user_id |
-| PUT |Users | UPDATE | /users/planners/:user_id |
+| POST | Users | CREATE | /users/planner |
+| GET | Users | SHOW | /users/planner/:user_id |
+| PUT |Users | UPDATE | /users/planner/:user_id |
 | POST | Checklist | CREATE | /checklist/:user_id |
 | GET | Checklist | SHOW | /checklist/:user_id |
 | PUT | Checklist | UPDATE | /checklist/:user_id |
 | DELETE | Checklist | DESTROY | /checklist/:user_id |
-| POST | Users | CREATE | /users/providers |
-| GET | Users | SHOW | /users/providers/:user_id |
-| PUT |Users | UPDATE | /users/providers:user_id |
-| DELETE | Users| DESTROY | /users/providers:user_id  |
-| | | |
-| | | |
+| POST | Users | CREATE | /users/provider |
+| GET | Users | SHOW | /users/provider/:user_id |
+| PUT |Users | UPDATE | /users/provider:user_id |
+| DELETE | Users| DESTROY | /users/provider:user_id  |
+| GET | Services | SHOW| /provider/category |
+| GET | Services | SHOW | /provider/:provider_id
