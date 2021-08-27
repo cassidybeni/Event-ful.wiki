@@ -1,21 +1,29 @@
 # Backend Routes Table 
 
 ### If we are not doing service providers:
-> Still in progress / can be altered
+> Still unsure / may be altered
 
 | HTTP Method | Controller | Action | URL
 | ----------- | ----------- | ----------- | ----------- |
 | POST | Users | CREATE | /users |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| GET | Users | SHOW | /users/:userid |
+| POST | Checklist | CREATE | /checklist/:userid |
+| GET | Checklist | SHOW | /checklist/:userid |
+| PUT | Checklist | UPDATE | /checklist/:userid |
+| DELETE | Checklist | DESTROY | /checklist/:userid |
 | | | |
 | | | |
 
+
 ### If we are doing service providers:
+
+| HTTP Method | Controller | Action | URL
+| ----------- | ----------- | ----------- | ----------- |
+| POST | Users | CREATE | /users |
+| GET | Users | SHOW | /users/:userid |
+| POST | Checklist | CREATE | /checklist/:userid |
+| GET | Checklist | SHOW | /checklist/:userid |
+| PUT | Checklist | UPDATE | /checklist/:userid |
+| DELETE | Checklist | DESTROY | /checklist/:userid |
+| | | |
+| | | |
