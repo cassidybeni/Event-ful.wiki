@@ -10,12 +10,14 @@
 | /signup | POST /users|
 | /login | GET /users| 
 | /my-profile | GET /users/:user_id | 
+| /settings | DELETE /users/:user_id |
+| /settings | UPDATE /users/:user_id|
+| /checklist| POST | /checklist/:user_id |
+| /checklist | UPDATE | /checklist/:user_id |
+| /checklist| DELETE | /checklist/:user_id |
+| /checklist | GET | /checklist/:user_id |
 | /services/category | [input api endpoint] | 
 | /services/(category?)/:service_id | [input api endpoint]|
-| /settings | DELETE /planner-profile/:user_id |
-| /settings | UPDATE / planner-profile/:user_id |
-| | | 
-| | | 
 | | | 
 | | | 
 
@@ -35,14 +37,18 @@
 | ----------- | ----------- | 
 | /signup | POST /users|
 | /login | GET /users| 
-| /planner-profile | GET /users/planners/:user_id | 
-| /settings | DELETE /users/planners/:user_id |
-| /settings | UPDATE /users/planners/:user_id |
-| /provider-profile | GET /users/providers/:user_id |
-| /profile/edit | DELETE /users/providers/:user_id |
-| /profile/edit| UPDATE /users/providers/:user_id |
+| /planner-profile | GET /users/planner/:user_id | 
+| /settings | DELETE /users/planner/:user_id |
+| /settings | UPDATE /users/planner/:user_id |
+| /checklist| POST | /checklist/:user_id |
+| /checklist | UPDATE | /checklist/:user_id |
+| /checklist| DELETE | /checklist/:user_id |
+| /checklist | GET | /checklist/:user_id |
+| /provider-profile | GET /users/provider/:providerUser_id |
+| /profile/edit | DELETE /users/provider/:providerUser_id  |
+| /profile/edit| UPDATE /users/provider/:providerUser_id  |
 | /services/category | GET /provider/category | 
-| /services/(category?)/:service_id | GET /provider_id|
+| /services/(category?)/::providerUser_id  | GET /provider/::providerUser_id |
 | | |
 | | |
 | | |
