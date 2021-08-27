@@ -8,7 +8,7 @@
 | ----------- | ----------- | 
 | /signup | POST /users|
 | /login | GET /users| 
-| /my-profile | GET /users/user_id | 
+| /my-profile | GET /users/:id | 
 | /services/category | GET /services/category | 
 | /services/(category?)/:id | GET /services/(category?)/:service_id |
 | /favorites |GET /favorites | 
