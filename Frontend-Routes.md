@@ -39,7 +39,6 @@
 | /settings | DELETE /users/planners/:user_id |
 | /setting | UPDATE /users/planners/:user_id |
 | /provider-profile | GET /users/providers/:user_id |
-| /profile/create | POST /users/providers/:user_id |
 | /profile/edit | DELETE /users/providers/:user_id |
 | /profile/edit| UPDATE /users/providers/:user_id |
 | /services/category | GET /provider/category | 
