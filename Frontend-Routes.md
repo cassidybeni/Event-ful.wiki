@@ -29,14 +29,20 @@
 
 ### If we are doing service providers:
 
-(KEEP ALL TABLES IF DOING SERVICE PROVIDERS)
-
 
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
-| /profile/create | POST /provider-profile/:user_id |
-| /profile/edit | DELETE /provider-profile/:user_id |
-| /profile/edit| UPDATE /provider-profile/:user_id |
+| /signup | POST /users|
+| /login | GET /users| 
+| /planner-profile | GET /users/planners/:user_id | 
+| /settings | DELETE /users/planners/:user_id |
+| /setting | UPDATE /users/planners/:user_id |
+| /provider-profile | GET /users/providers/:user_id |
+| /profile/create | POST /users/providers/:user_id |
+| /profile/edit | DELETE /users/providers/:user_id |
+| /profile/edit| UPDATE //users/providers/:user_id |
+| /services/category | GET /provider/category | 
+| /services/(category?)/:service_id | GET /provider_id|
 | | |
 | | |
 | | |
