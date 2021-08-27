@@ -52,11 +52,16 @@ etc...
 
 **Service Provider:**
 
-1. **Profile full CRUD:**
+1. **Profile full CRUD (w/out images):**
 * Profile edit page ()
 * Profile show page ()
 * Backend routes and logic ()
-2. **Appointment tracking**
+2. **Image Uploading (on edit page):**
+* Learning about implementing upload feature ()
+* Adding upload functionality to form ()
+* Learning about storing uploaded images on the backend ()
+> room for more here 
+3. **Appointment tracking**
 > Still needs to be figured out 
 
 etc ...
