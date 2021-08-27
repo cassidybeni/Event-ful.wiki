@@ -48,7 +48,7 @@
 | /profile/edit | DELETE /users/provider/:providerUser_id  |
 | /profile/edit| UPDATE /users/provider/:providerUser_id  |
 | /services/category | GET /provider/category | 
-| /services/(category?)/:providerUser_id  | GET /provider/::providerUser_id |
+| /services/(category?)/:providerUser_id  | GET /provider/:providerUser_id |
 | | |
 | | |
 | | |
