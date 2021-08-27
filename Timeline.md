@@ -1,20 +1,28 @@
 # Timeline
 
 **Still in progress (time-frames should go in parentheses) :** 
-> (In order to fill in the other numbers, we have to figure out what our key features are aside from user authentication)
+> (In order to fill in the other numbers, we have to figure out what our other key features are)
 
 ###  If we are not doing service providers:
 
 **Event Planner:**
 1. **User authentication** complete with signup and login ( )
+* Learning about user authentication ()
 * Signup Form ()
 * Login Form ()
 * Database schema ()
 * Routes and backend logic ()
-2. 
-3.
-4.
-5. 
+2. **Checklist full CRUD:**
+* Checklist creation form ()
+* Database schema ()
+* Backend routes and logic ()
+* Checklist show page ()
+* Checklist edit page ()
+3. **Services:** 
+* Api calls ()
+* Specific-Category index page ()
+* Service show page ()
+
 
 etc...
 
@@ -29,11 +37,16 @@ etc...
 
 **Event Planner:**
 
-1.
-2. 
-3.
-4.
-5. 
+1. **Checklist full CRUD:**
+* Checklist creation form ()
+* Database schema ()
+* Backend routes and logic ()
+* Checklist show page ()
+* Checklist edit page ()
+2. **Services:** 
+* Api calls ()
+* Specific-Category index page ()
+* Service show page ()
 
 etc... 
 
