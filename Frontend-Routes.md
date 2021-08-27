@@ -17,8 +17,8 @@
 | /dashboard | UPDATE /checklist/:user_id |
 | /dashboard| DELETE /checklist/:user_id |
 | /dashboard | GET  /checklist/:user_id |
-| /services/category | [input api endpoint] | 
-| /services/(category?)/:service_id | [input api endpoint]|
+| /services/:category | [input api endpoint] | 
+| /services/:category/:service_id | [input api endpoint]|
 | | | 
 | | | 
 
