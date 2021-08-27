@@ -13,7 +13,7 @@
 | /services/category | [input api endpoint] | 
 | /services/(category?)/:service_id | [input api endpoint]|
 | /settings | DELETE /planner-profile/:user_id |
-| /setting | UPDATE / planner-profile/:user_id |
+| /settings | UPDATE / planner-profile/:user_id |
 | | | 
 | | | 
 | | | 
