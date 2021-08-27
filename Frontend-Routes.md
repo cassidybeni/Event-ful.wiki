@@ -10,6 +10,7 @@
 | /signup | POST /users|
 | /login | GET /users| 
 | /my-profile | GET /users/:user_id | 
+| /settings | GET /users/:user_id |
 | /settings | DELETE /users/:user_id |
 | /settings | UPDATE /users/:user_id|
 | /checklist| POST | /checklist/:user_id |
