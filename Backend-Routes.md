@@ -29,8 +29,8 @@
 | PUT | Checklist | UPDATE | /checklist/:user_id |
 | DELETE | Checklist | DESTROY | /checklist/:user_id |
 | POST | Users | CREATE | /users/provider |
-| GET | Users | SHOW | /users/provider/:user_id |
-| PUT |Users | UPDATE | /users/provider:user_id |
-| DELETE | Users| DESTROY | /users/provider:user_id  |
+| GET | Users | SHOW | /users/provider/:providerUser_id  |
+| PUT |Users | UPDATE | /users/provider/:providerUser_id |
+| DELETE | Users| DESTROY | /users/provider/:providerUser_id  |
 | GET | Services | SHOW| /provider/category |
-| GET | Services | SHOW | /provider/:provider_id
+| GET | Services | SHOW | /provider/:providerUser_id 
