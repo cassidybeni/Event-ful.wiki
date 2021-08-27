@@ -53,3 +53,11 @@
 | | |
 | | |
 | | |
+
+> If we're doing favorites:
+
+| Front-end Route | Backend API | 
+| ----------- | ----------- | 
+| /favorites |GET /favorites/:user_id | 
+| /favorites | POST /favorites/:user_id| 
+| /favorites |DELETE /favorites/:user_id |
