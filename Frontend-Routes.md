@@ -3,6 +3,7 @@
 ### If we are not doing service providers:
 
 **Event Planner:**
+> favorites is still under consideration
 
 | Front-end Route | Backend API | 
 | ----------- | ----------- | 
