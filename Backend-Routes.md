@@ -6,11 +6,12 @@
 
 | HTTP Method | Controller | Action | URL
 | ----------- | ----------- | ----------- | ----------- |
-| POST | Users | CREATE | /users |
-| GET | Users | SHOW | /users/:userid |
-| POST | Checklist | CREATE | /checklist/:userid |
-| GET | Checklist | SHOW | /checklist/:userid |
-| PUT | Checklist | UPDATE | /checklist/:userid |
+| POST | Users | CREATE | /users/ |
+| GET | Users | SHOW | /users/:user_id |
+| PUT |Users | UPDATE | /users/:user_id |
+| POST | Checklist | CREATE | /checklist/:user_id |
+| GET | Checklist | SHOW | /checklist/:user_id |
+| PUT | Checklist | UPDATE | /checklist/:user_id |
 | DELETE | Checklist | DESTROY | /checklist/:userid |
 | | | |
 | | | |
@@ -20,15 +21,16 @@
 
 | HTTP Method | Controller | Action | URL
 | ----------- | ----------- | ----------- | ----------- |
-| POST | Users | CREATE | /users |
-| GET | Users | SHOW | /users/:userid |
-| POST | Checklist | CREATE | /checklist/:userid |
-| GET | Checklist | SHOW | /checklist/:userid |
-| PUT | Checklist | UPDATE | /checklist/:userid |
-| DELETE | Checklist | DESTROY | /checklist/:userid |
-| POST | ServiceProfile | CREATE | /profile/:userid |
-| GET | ServiceProfile | SHOW | /profile/:userid |
-| PUT | ServiceProfile| UPDATE | /profile/:userid |
-| DELETE | ServiceProfile | DESTROY | /profile/:userid |
+| POST | Users | CREATE | /users/planners |
+| GET | Users | SHOW | /users/planners/:user_id |
+| PUT |Users | UPDATE | /users/planners/:user_id |
+| POST | Checklist | CREATE | /checklist/:user_id |
+| GET | Checklist | SHOW | /checklist/:user_id |
+| PUT | Checklist | UPDATE | /checklist/:user_id |
+| DELETE | Checklist | DESTROY | /checklist/:user_id |
+| POST | Users | CREATE | /users/providers |
+| GET | Users | SHOW | /users/providers/:user_id |
+| PUT |Users | UPDATE | /users/providers:user_id |
+| DELETE | Users| DESTROY | /users/providers:user_id  |
 | | | |
 | | | |
