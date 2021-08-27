@@ -16,7 +16,7 @@
 | /checklist| POST /checklist/:user_id |
 | /checklist | UPDATE /checklist/:user_id |
 | /checklist| DELETE /checklist/:user_id |
-| /checklist | GET | /checklist/:user_id |
+| /checklist | GET  /checklist/:user_id |
 | /services/category | [input api endpoint] | 
 | /services/(category?)/:service_id | [input api endpoint]|
 | | | 
