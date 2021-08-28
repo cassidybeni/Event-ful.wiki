@@ -32,5 +32,5 @@
 | GET | Users | SHOW | /users/provider/:providerUser_id  |
 | PUT |Users | UPDATE | /users/provider/:providerUser_id |
 | DELETE | Users| DESTROY | /users/provider/:providerUser_id  |
-| GET | Services | SHOW| /provider/category |
+| GET | Services | SHOW| /provider/:category |
 | GET | Services | SHOW | /provider/:providerUser_id 
