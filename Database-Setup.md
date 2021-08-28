@@ -1,5 +1,7 @@
 # PSQL Database Schema 
 
+```
+
 DROP DATABASE IF EXISTS providers_dev;
 CREATE DATABASE providers_dev;
 \c providers_dev;
@@ -16,3 +18,5 @@ CREATE TABLE quotes (
     has_equipment BOOLEAN,
     available BOOLEAN
 );
+
+```
