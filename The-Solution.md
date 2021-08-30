@@ -1,4 +1,4 @@
-# Party Planner
+# [ Party Planner ]
 
 
 We’ve figured out a way to keep you organized. The [Party Planning App] is figuratively a one-stop-shop for all your party essentials. Need a DJ? Bam. Need a venue? Got that too. We took the hassle out of all of your party planning woes and streamlined them into one full app. This app will allow users to create a checklist of the vendors they need, as well as help the user to find and connect with them. Along with having the ability to keep track of what they have/have not booked, the user will also be able to easily access all of their booked vendor's information. In addition, this app will give users the ability to keep track of their booking expenses. 
