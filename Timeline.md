@@ -17,9 +17,9 @@
 * Category-Specific index page ()
 * Vendor show page ()
 4.**Favorites:** ()
-* Database Schema 
-* Back-end logic
+* Database Schema ()
+* Back-end logic ()
 * Adding favoriting functionality to Vendor show page ()
-* Building the favorites index page 
+* Building the favorites index page ()
 5.**Bookings:**()
-* Building the booked index page
+* Building the booked index page ()
