@@ -6,7 +6,7 @@
 * DJ / MUSIC PERFORMER
 * Catering 
 * Venue
-> We can expand on this if necessary ... 
+> etc ... 
 4. A user should be able to click on a service in their checklist and view multiple providers for the service.
 5. A user should be able to click on a service provider and see a detailed view
 * An image of the service/provider
@@ -15,5 +15,12 @@
 * Directly connect to the service provider
 6. A user should be able to track their progress
 * check or uncheck from their checklist once a service is booked
-> * possibly view favorites for each category
+* view favorites for each category
+* * View favorite's contact information
+7. A user should be able to easily access vendor information
+* view a page of all booked vendor's contact information
+8. A user should be able to track their vendor budget
+* input/edit their budget 
+* input vendor cost after booking
+* see an updated budget amount / an indicator of wether they are on or over budget
 
