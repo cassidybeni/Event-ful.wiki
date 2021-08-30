@@ -18,4 +18,9 @@
 | /favorites | POST /favorites/:user_id| 
 | /favorites |DELETE /favorites/:user_id |
 | /favorites |UPDATE /favorites/:user_id |
+| /booked |GET /booked/:user_id | 
+| /booked | POST /booked/:user_id| 
+| /booked |DELETE /booked/:user_id |
+| /booked |UPDATE /booked/:user_id |
+
 
