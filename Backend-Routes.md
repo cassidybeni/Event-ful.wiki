@@ -14,4 +14,8 @@
 | POST | Favorites| CREATE | /favorites/:user_id |
 | DELETE | Favorites| DESTROY | /favorites/:user_id |
 | PUT |Favorites | UPDATE | /favorites/:user_id |
+| GET | Checklist | SHOW | /booked/:user_id |
+| POST | Checklist| CREATE | /booked/:user_id|
+| DELETE | Checklist| DESTROY | /booked/:user_id |
+| PUT | Checklist | UPDATE | /booked/:user_id |
 
