@@ -6,13 +6,20 @@
 * Login Form ()
 * Database schema ()
 * Routes and backend logic ()
-2. **Checklist full CRUD:**
-* Checklist creation form ()
+2. **Checklist full CRUD:** ()
+* Checklist creation form including budget ()
 * Database schema ()
 * Backend routes and logic ()
 * Checklist show page ()
 * Checklist edit page ()
-3. **Services:** 
+3. **Vendors:** ()
 * Api calls ()
-* Specific-Category index page ()
-* Service show page ()
+* Category-Specific index page ()
+* Vendor show page ()
+4.**Favorites:** ()
+* Database Schema 
+* Back-end logic
+* Adding favoriting functionality to Vendor show page ()
+* Building the favorites index page 
+5.**Bookings:**()
+* Building the booked index page
