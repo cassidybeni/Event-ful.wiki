@@ -19,6 +19,7 @@
 * Directly connect to the service provider
 6. A user should be able to track their progress
 * check or uncheck from their checklist once a service is booked
+> * possibly view favorites for each category
 
 
 ### If we are doing service providers:
@@ -39,6 +40,7 @@
 * Book the service straight from the application
 6. A user should be able to track their progress.
 * check or uncheck from their checklist once a service is booked
+> * possibly view favorites for each category
 
 **Service Provider:**
 1. A user should be able to create an account.
