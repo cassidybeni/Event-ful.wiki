@@ -37,6 +37,13 @@ CREATE TABLE tasklist (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE booked (
+    user_id FOREIGN KEY REFERENCES users(user_id)(ON UPDATE CASCADE ON DELETE CASCADE), 
+    task_id FOREIGN KEY REFERENCES tasklist(task_id),
+    vendor_name VARCHAR (255) NOT NULL, 
+    amount INTEGER
+);
+
 ```
 
 
