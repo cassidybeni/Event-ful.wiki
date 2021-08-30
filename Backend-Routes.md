@@ -10,6 +10,8 @@
 | GET | Checklist | SHOW | /checklist/:user_id |
 | PUT | Checklist | UPDATE | /checklist/:user_id |
 | DELETE | Checklist | DESTROY | /checklist/:user_id |
-| | | |
-| | | |
+| GET | Favorites | SHOW | /favorites/:user_id |
+| POST | Favorites| CREATE | /favorites/:user_id |
+| DELETE | Favorites| DESTROY | /favorites/:user_id |
+| PUT |Favorites | UPDATE | /favorites/:user_id |
 
