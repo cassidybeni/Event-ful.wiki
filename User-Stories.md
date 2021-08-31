@@ -9,7 +9,7 @@
 * Decorator 
 * Equipment/Rentals
 * Invitation Printing
-* Photographer/Videographer
+* Photographer
 4. A user should be able to click on a service in their checklist and view multiple providers for the service.
 5. A user should be able to click on a service provider and see a detailed view
 * An image of the service/provider
