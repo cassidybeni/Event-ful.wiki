@@ -1,7 +1,7 @@
 # [ Event(ful) ]
 
 
-The Event(ful) App is a one-stop-shop for your event organizing. This app will allow users to create event ________ .
+The Event(ful) App is a one-stop-shop for your vendor-booking organization. This app will allow users to create event ________ .
 
 For each event that they are planning, the user will be able to:
 * **Create** a checklist of the vendors that they need
