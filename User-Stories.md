@@ -20,7 +20,6 @@
 * An image of the vendor
 * Description of the vendor
 * Website/contact info
-* Directly connect to the vendor
 7. A user should be able to track their booking progress
 * check or uncheck from their checklist once a vendor is booked
 * view favorites for each category
