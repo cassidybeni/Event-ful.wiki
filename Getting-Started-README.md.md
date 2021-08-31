@@ -64,7 +64,7 @@ In the search bar `Quickly add add-ons` - search for `postgres` - choose `heroku
 - Note: even though hobby dev is free, you may be required to provide a credit card
 - In new view, click on `heroku Postgres / attached as DATABASE` => Settings
 
-![](./assets/heroku-database-dash.png)
+![](../assets/heroku-database-dash.png)
 
 You will need to make these key value pairs in your heroku app
 
@@ -85,7 +85,7 @@ PG_USER=bcwmtakzkmkdxr
 PG_PASSWORD=afb0a7a9396af1bac763154f5649e049ce280658bef0ded7efde6
 ```
 
-![](./assets/heroku-config-vars.png)
+![](../assets/heroku-config-vars.png)
 
 - make sure you are on the same directory level as your `package.json` of your `back-end` directory
 
