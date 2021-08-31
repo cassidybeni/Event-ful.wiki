@@ -21,7 +21,7 @@
 | /favorites | POST /favorites/:user_id| 
 | /favorites |DELETE /favorites/:user_id |
 | /favorites |UPDATE /favorites/:user_id |
-| /booked/:event_id |GET /booked/:user_id | 
+| /booked/:event_id |GET /booked/:user_id/:event_id  | 
 | /booked/:event_id | POST /booked/:user_id/:event_id | 
 | /booked/:event_id |DELETE /booked/:user_id/:event_id |
 | /booked/:event_id |UPDATE /booked/:user_id/:event_id |
