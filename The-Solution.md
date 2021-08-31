@@ -1,4 +1,4 @@
-# [ Event(ful) ]
+# Event(ful) 
 
 
 The Event(ful) App is a one-stop-shop for your vendor-booking organization. This app will allow users to create an event that they are planning for.
