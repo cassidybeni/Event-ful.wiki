@@ -22,6 +22,7 @@
 * Website/contact info
 7. A user should be able to track their booking progress
 * check or uncheck from their checklist once a vendor is booked
+* choose favorite vendors that they want to come back to
 8. A user should be able to easily access booked vendor's/ favorite vendor's information
 * view a page of all booked vendor's contact/address information
 * View a page of favorite's contact/address information
