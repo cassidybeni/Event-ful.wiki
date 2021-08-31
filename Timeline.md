@@ -16,7 +16,7 @@
 * Building the booked index page (1 day)  // same setup as the favorites page //
 4. **Vendors:** (4 days)
 * Api urls file setup (2 days)
-* Category-Specific index page (1 day)
+* Category-Specific index page [Zip code form at the top or side] (1 day)
 * Vendor show page (1 day)
 5. **Favorites:** (7 days)
 * Database Schema (2 days)
