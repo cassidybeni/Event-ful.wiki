@@ -30,9 +30,17 @@ CREATE TABLE booked (
     user_id FOREIGN KEY REFERENCES users(user_id)(ON UPDATE CASCADE ON DELETE CASCADE), 
     task_id FOREIGN KEY REFERENCES tasklist(task_id),
     vendor_name VARCHAR (255) NOT NULL, 
+    vendor_address VARCHAR (255) NOT NULL,
     amount INTEGER
 );
 
+
+DROP TABLE IF EXISTS favorites
+CREATE TABLE favorites (
+    user_id FOREIGN KEY REFERENCES users(user_id)(ON UPDATE CASCADE ON DELETE CASCADE), 
+    vendor_name VARCHAR (255) NOT NULL, 
+    vendor_address VARCHAR (255) NOT NULL
+);
 ```
 
 
