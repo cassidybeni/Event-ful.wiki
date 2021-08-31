@@ -26,8 +26,8 @@
 * check or uncheck from their checklist once a service is booked
 * view favorites for each category
 9. A user should be able to easily access vendor information
-* view a page of all booked vendor's contact information
-* View favorite's contact information
+* view a page of all booked vendor's contact/address information
+* View favorite's contact/address information
 10. A user should be able to track their vendor budget
 * input/edit their budget 
 * input vendor cost after booking
