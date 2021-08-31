@@ -13,11 +13,22 @@
 | last_login | TIMESTAMP | |
 
 
-### task_list
+### events
 
 | Column Name | Datatype | Constraints |
 | ----------- | ----------- | ----------- |
 | user_id | INT | f_key: ref users(user_id) |
+| event_id | SERIAL PRIMARY KEY|  |
+| event_name | VARCHAR(255) | not null |
+| event_date|  VARCHAR(255) | not null |
+
+
+### tasks
+
+| Column Name | Datatype | Constraints |
+| ----------- | ----------- | ----------- |
+| user_id | INT | f_key: ref users(user_id) |
+| event_id | INT | f_key: ref events(event_id) |
 | task_id | SERIAL PRIMARY KEY|  |
 | task_name | VARCHAR(255) | not null |
 | is_completed| BOOLEAN | not null default false|
