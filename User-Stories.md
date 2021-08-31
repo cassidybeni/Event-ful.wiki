@@ -19,6 +19,7 @@
 6. A user should be able to click on a vendor and see a detailed view
 * An image of the vendor
 * Description of the vendor
+* Vendor Rating
 * Website/contact info
 7. A user should be able to track their booking progress
 * check or uncheck from their checklist once a vendor is booked
