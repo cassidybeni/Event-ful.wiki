@@ -17,7 +17,7 @@
 
 | Column Name | Datatype | Constraints |
 | ----------- | ----------- | ----------- |
-| user_id | FOREIGN KEY REFERENCES users(user_id)|  |
+| user_id | INT | f_key: ref users(user_id) |
 | task_id | SERIAL PRIMARY KEY|  |
 | task_name | VARCHAR(255) | not null |
 | is_completed| BOOLEAN | not null default false|
@@ -29,8 +29,8 @@
 
 | Column Name | Datatype | Constraints |
 | ----------- | ----------- | ----------- |
-| user_id | FOREIGN KEY REFERENCES users(user_id)|  |
-| task_id | FOREIGN KEY REFERENCES tasklist(task_id)|  |
+| user_id | INT | f_key: ref users(user_id)  |
+| task_id | INT | f_key: ref tasklist(task_id) |
 | vendor_name | VARCHAR(255) | not null |
 | vendor_address| VARCHAR(255) | not null |
 | vendor_phone_number | INTEGER | not null |
@@ -41,7 +41,7 @@
 
 | Column Name | Datatype | Constraints |
 | ----------- | ----------- | ----------- |
-| user_id | FOREIGN KEY REFERENCES users(user_id)|  |
+| user_id | INT | f_key: ref users(user_id) |
 | vendor_name | VARCHAR(255) | not null |
 | vendor_address| VARCHAR(255) | not null |
 | vendor_phone_number | INTEGER | not null |
