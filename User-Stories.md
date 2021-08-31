@@ -6,7 +6,7 @@
 * DJ / MUSIC PERFORMER
 * Catering 
 * Venue
-* Decorater 
+* Decorator 
 * Equipment
 * Invitation Printing
 * Photographer/Videographer
