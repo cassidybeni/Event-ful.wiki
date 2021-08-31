@@ -6,7 +6,10 @@
 * DJ / MUSIC PERFORMER
 * Catering 
 * Venue
-> etc ... 
+* Decorater 
+* Equipment
+* Invitation Printing
+* Photographer/Videographer
 4. A user should be able to click on a service in their checklist and view multiple providers for the service.
 5. A user should be able to click on a service provider and see a detailed view
 * An image of the service/provider
