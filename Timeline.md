@@ -7,10 +7,10 @@
 * Database schema (2 days)
 * Routes and backend logic ( 3 days)
 2. **Checklist full CRUD:** (8 days)
-* Checklist creation form including budget (1 day)
+* Checklist creation form including budget for each vendor (1 day)
 * Database schema (2 days)
 * Backend routes and logic (3 days)
-* Checklist show page (1 page)
+* Dashboard [checklist, budget, countdown?] show page (1 page)
 * Checklist edit page (1 page)
 3. **Bookings:**(1 day)
 * Building the booked index page (1 day)  // same setup as the favorites page //
