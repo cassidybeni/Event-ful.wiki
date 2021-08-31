@@ -4,7 +4,6 @@
 | ----------- | ----------- | 
 | /signup | POST /users|
 | /login | GET /users| 
-| /my-profile | GET /users/:user_id | 
 | /settings | GET /users/:user_id |
 | /settings | DELETE /users/:user_id |
 | /settings | UPDATE /users/:user_id|
@@ -22,9 +21,9 @@
 | /favorites | POST /favorites/:user_id| 
 | /favorites |DELETE /favorites/:user_id |
 | /favorites |UPDATE /favorites/:user_id |
-| /booked |GET /booked/:user_id | 
-| /booked | POST /booked/:user_id| 
-| /booked |DELETE /booked/:user_id |
-| /booked |UPDATE /booked/:user_id |
+| /booked/:event_id |GET /booked/:user_id | 
+| /booked/:event_id | POST /booked/:user_id| 
+| /booked/:event_id |DELETE /booked/:user_id |
+| /booked/:event_id |UPDATE /booked/:user_id |
 
 
