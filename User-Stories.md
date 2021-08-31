@@ -21,6 +21,7 @@
 * Description of the vendor
 * Vendor Rating
 * Website/contact info
+* Reviews 
 7. A user should be able to track their booking progress
 * check or uncheck from their checklist once a vendor is booked
 * choose favorite vendors that they want to come back to
