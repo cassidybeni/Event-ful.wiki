@@ -1,7 +1,9 @@
 # Event(ful) 
 
 
-The Event(ful) App is a one-stop-shop for your vendor-booking organization. This app will allow users to create an event that they are planning for.
+The Event(ful) App is a one-stop-shop for your vendor-booking organization. 
+
+This app will allow users to create an event that they are planning for.
 
 For the event that they are planning, the user will be able to:
 * **Create** a checklist of the vendors that they need
