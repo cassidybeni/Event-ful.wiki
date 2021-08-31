@@ -7,7 +7,7 @@
 * Catering 
 * Venue
 * Decorator 
-* Equipment
+* Equipment/Rentals
 * Invitation Printing
 * Photographer/Videographer
 4. A user should be able to click on a service in their checklist and view multiple providers for the service.
