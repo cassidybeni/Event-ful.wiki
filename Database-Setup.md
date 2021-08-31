@@ -33,7 +33,7 @@
 | task_id | INT | f_key: ref tasklist(task_id) |
 | vendor_name | VARCHAR(255) | not null |
 | vendor_address| VARCHAR(255) | not null |
-| vendor_phone_number | INTEGER | not null |
+| vendor_phone_number | INT | not null |
 | amount | INT | not null |
 
 
@@ -44,7 +44,7 @@
 | user_id | INT | f_key: ref users(user_id) |
 | vendor_name | VARCHAR(255) | not null |
 | vendor_address| VARCHAR(255) | not null |
-| vendor_phone_number | INTEGER | not null |
+| vendor_phone_number | INT | not null |
 
 
 
