@@ -1,6 +1,8 @@
 # Detailing the problem to fix
 
 
-**Event Planner:** Planning an event on your own can be time consuming and can become a disorganized mess pretty quickly. When planning an event, you usually have to do extensive Google searches to find and book the vendors you're looking for. Once you book, keeping track of the many vendors (contact information, cost, etc.), what has and hasn't already been booked, and whether or not you're staying on budget is usually done using multiple apps. If you're old school, maybe you keep track using plain old pen and paper. But what if there was an easier, more organized way?
+The **amateur event planner** doesn't have much experience finding vendors, keeping track of their budget, or monitoring their progress. These essential aspects of planning an event are spread out across different platforms. For example, one might use Google or Yelp to find and connect with vendors. However, there are many necessities to consider (catering, music, photography, etc.) when planning a party, which can lead to multiple search queries. In order to keep track of all of their booked vendor's information (contact, cost, etc.), what vendors they have and have yet to book, as well as if they are still on budget, they may use a Microsoft excel spreadsheet. But, Excel does not create organized checklists for your events, instead you are required to create these tables and populate them with information yourself. While these separate entities are okay on their own, for an individual who struggles with multitasking, it would take resiliency on their part to stay organized.
+
+
 
 
