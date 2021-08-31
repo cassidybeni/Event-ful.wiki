@@ -25,7 +25,7 @@
 8. A user should be able to track their progress
 * check or uncheck from their checklist once a service is booked
 * view favorites for each category
-9. A user should be able to easily access vendor information
+9. A user should be able to easily access booked vendor's information
 * view a page of all booked vendor's contact/address information
 * View favorite's contact/address information
 10. A user should be able to track their vendor budget
