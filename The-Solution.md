@@ -3,7 +3,7 @@
 
 The Event(ful) App is a one-stop-shop for your vendor-booking organization. This app will allow users to create event ________ .
 
-For each event that they are planning, the user will be able to:
+For the event that they are planning, the user will be able to:
 * **Create** a checklist of the vendors that they need
 * **Find** and **connect** with vendors
 * **Favorite** vendors that they would like to keep in mind 
