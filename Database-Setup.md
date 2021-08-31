@@ -7,19 +7,6 @@ CREATE DATABASE partyplanning_dev;
 \c partyplanning_dev;
 
 
-DROP TABLE IF EXISTS providers;
-CREATE TABLE providers (
-    id SERIAL PRIMARY KEY, 
-    provider_name TEXT, 
-    service TEXT,
-    price INTEGER,
-    private_events BOOLEAN, 
-    event_types TEXT,
-    has_equipment BOOLEAN,
-    available BOOLEAN
-);
-
-
 CREATE TABLE users (
     user_id SERIAL PRIMARY KEY, 
     username VARCHAR (50) UNIQUE NOT NULL, 
