@@ -6,7 +6,6 @@
 * Name of Event
 * Date of Event 
 * Zip code of event
-* Event budget
 4. Under specific event, a user should be able to create/edit a checklist of what vendors they are looking for (as well as how much they would like to spend on each)
 * DJ / MUSIC PERFORMER
 * Catering 
