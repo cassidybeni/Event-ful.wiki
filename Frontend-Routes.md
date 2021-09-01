@@ -4,9 +4,9 @@
 | ----------- | ----------- | 
 | /signup | POST /users|
 | /login | GET /users| 
-| /settings | GET /users/:user_id |
-| /settings | DELETE /users/:user_id |
-| /settings | UPDATE /users/:user_id|
+| /dashboard | GET /users/:user_id |
+| /dashboard | DELETE /users/:user_id |
+| /dashboard | UPDATE /users/:user_id|
 | /dashboard| POST /events/:user_id |
 | /dashboard | UPDATE /events/:user_id |
 | /dashboard| DELETE /events/:user_id |
