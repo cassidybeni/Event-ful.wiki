@@ -9,7 +9,7 @@
 * Development
 
 ### Overview
-
+The average person does not have much experience planning events. This task includes finding vendors, keeping track of budget, or simply monitoring the status of the vendors that have and have not been booked. 
 
 ### Project Structure
 
