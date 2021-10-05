@@ -1,4 +1,4 @@
-# Event(ful) Capstone App
+# Event(ful) Capstone Party Planning App
 
 ### Overview
 
