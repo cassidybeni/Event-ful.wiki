@@ -1,7 +1,14 @@
 # Event(ful) Capstone Party Planning App
 
-### Overview
 
+
+### Table of Content
+* Overview
+* Project Structure
+* Usage 
+* Development
+
+### Overview
 
 ### Project Structure
 
